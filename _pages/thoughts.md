@@ -24,6 +24,186 @@ As it’s said: this is life, your life, and your only life - so live it to the 
 ---
 
 <div class="small-quote">
+  <p>What I create, I remember. What I consume, I forget.</p>
+  <span class="author">- Naval Ravikant</span>
+</div>
+
+<div class="small-quote">
+  <p>When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless.</p>
+  <span class="author">- Warren Buffett</span>
+</div>
+
+<div class="small-quote">
+  <p>I have always been fascinated by the law of reversed effort. Sometimes I call it the “backwards law.” When you try to stay on the surface of the water, you sink; but when you try to sink, you float. When you hold your breath, you lose it—which immediately calls to mind an ancient and much neglected saying, “Whosoever would save his soul shall lose it.”</p>
+  <span class="author">- Alan W. Watts, The Wisdom of Insecurity</span>
+</div>
+
+<div class="small-quote">
+  <p>Hypocrisy is the homage vice pays to virtue.</p>
+  <span class="author">- François de La Rochefoucauld</span>
+</div>
+
+<div class="small-quote">
+  <p>He that has once done you a kindness will be more ready to do you another, than he whom you yourself have obliged.</p>
+  <span class="author">- An old maxim that Benjamin Franklin learnt</span>
+</div>
+
+<div class="small-quote">
+  <p>Ars gratia artis (art for art’s sake).</p>
+  <span class="author">- Metro-Goldwyn-Mayer (MGM) Motto</span>
+</div>
+
+<div class="small-quote">
+  <p>Feed the man, train the lion and tend the beast.</p>
+  <span class="author">- Bygone Philosophy</span>
+</div>
+
+<div class="small-quote">
+  <p>Being yourself will cost you everything, it’s worth it.</p>
+  <span class="author">- Robert Greene</span>
+</div>
+
+<div class="small-quote">
+  <p>Life without endeavor is like entering a jewel mine and coming out with empty hands.</p>
+  <span class="author">- Japanese Proverb</span>
+</div>
+
+<div class="small-quote"><p>In the pursuit or process of loving someone, it’s okay to get lost, changed, or even transformed. But it’s never worth losing oneself.</p></div>
+
+<div class="small-quote"><p>I don’t understand life, not even to the smallest bit. Acknowledging this, feels better.</p></div>
+
+<div class="small-quote"><p>In pursuit of anything, something’s lost and something’s gained.</p></div>
+
+<div class="small-quote">
+  <p>People will come to adore the technologies that undo their capacities to think.</p>
+  <span class="author">- Neil Postman</span>
+</div>
+
+<div class="small-quote">
+  <p>How you do anything is how you do everything.</p>
+  <span class="author">- T. Harv Eker, Secrets of the Millionaire Mind</span>
+</div>
+
+<div class="small-quote">
+  <p>Wars begin when you will, but they do not end when you please.</p>
+  <span class="author">- Florentine Histories, Machiavelli</span>
+</div>
+
+<div class="small-quote">
+  <p>It is a dangerous thing to rely upon the protection of others, or to believe that peace can be maintained without the means of defending it.</p>
+  <span class="author">- The Prince, Machiavelli</span>
+</div>
+
+<div class="small-quote">
+  <p>Si vis pacem, para bellum (If you want peace, prepare for war).</p>
+  <span class="author">- Epitoma Rei Militaris, Publius Flavius Vegetius Renatus</span>
+</div>
+
+<div class="small-quote">
+  <p>The self you refuse to face will rule your life from the shadows.</p>
+  <span class="author">- Carl Jung</span>
+</div>
+
+<div class="small-quote">
+  <p>[Venture capital] is all about figuring out which questions are the right questions to ask, and since we don’t have a clue what the right answer is, we’re very interested in the process by which the entrepreneur gets to the conclusion that he offers. Our business is a business of highly intuitive decision making and the fact that it’s done in a scientific area doesn’t make it scientifically practical to make decisions that way…</p>
+  <span class="author">- Don Valentine</span>
+</div>
+
+<div class="small-quote">
+  <p>The art of storytelling is incredibly important. Learning to tell a story is critically important because that’s how the money works. The money flows as a function of the story.</p>
+  <span class="author">- Don Valentine</span>
+</div>
+
+<div class="small-quote">
+  <p>What is important is to have the ability and willingness to be different. Great companies are built with different products by different people.</p>
+  <span class="author">- Don Valentine</span>
+</div>
+
+<div class="small-quote">
+  <p>The trouble with the first time entrepreneur is that he doesn’t know what he doesn’t know. After a failure, he does know what he doesn’t know and can beat the hell out of people who still have to learn.</p>
+  <span class="author">- Don Valentine</span>
+</div>
+
+<div class="small-quote">
+  <p>All companies that go out of business do so for the same reason – they run out of money.</p>
+  <span class="author">- Don Valentine</span>
+</div>
+
+<div class="small-quote">
+  <p>Business success contains the seeds of its own destruction. The more successful you are, the more people want a chunk of your business and then another chunk and then another until there is nothing.</p>
+  <span class="author">- Andy Grove</span>
+</div>
+
+<div class="small-quote">
+  <p>The ability to recognize that the winds have shifted and to take appropriate action before you wreck your boat is crucial to the future of an enterprise.</p>
+  <span class="author">- Andy Grove</span>
+</div>
+
+<div class="small-quote">
+  <p>As we know, there are known knowns; there are things we know we know. We also know there are known unknowns; that is to say we know there are some things we do not know. But there are also unknown unknowns — the ones we don’t know we don’t know.</p>
+  <span class="author">- Don Rumsfeld</span>
+</div>
+
+<div class="small-quote">
+  <p>One does not become enlightened by imagining figures of light, but by making the darkness conscious. The latter procedure, however, is disagreeable and therefore not popular.</p>
+  <span class="author">- C.G. Jung</span>
+</div>
+
+<div class="small-quote">
+  <p>The more difficult the decision, the less it matters what you choose.</p>
+  <span class="author">- Eugene Kleiner</span>
+</div>
+
+<div class="small-quote">
+  <p>“Build one business at a time. Most business plans are overly ambitious. Concentrate on being successful in one endeavor first.” “What tips me off that a business will be successful is that they have a narrow focus of what they want to do, and they plan a sufficient amount of effort and money to do it. Focus is essential.”</p>
+  <span class="author">- Eugene Kleiner</span>
+</div>
+
+<div class="small-quote">
+  <p>You have to create deals to be really successful.</p>
+  <span class="author">- Eugene Kleiner</span>
+</div>
+
+<div class="small-quote">
+  <p>“The time to take the tarts is when they’re being passed. When the money is available, take it.” “When the hors d’oeuvres are passing, take two.”</p>
+  <span class="author">- Eugene Kleiner</span>
+</div>
+
+<div class="small-quote">
+  <p>It’s difficult to see the picture when you’re inside the frame.</p>
+  <span class="author">- Eugene Kleiner</span>
+</div>
+
+<div class="small-quote">
+  <p>If you want to persuade, appeal to interest not to reason.</p>
+  <span class="author">- Ben Franklin</span>
+</div>
+
+<div class="small-quote">
+  <p>Closed mouths don’t get fed.</p>
+  <span class="author">- Alice Bow</span>
+</div>
+
+<div class="small-quote">
+  <p>I mean I wasn’t a founder in the sense that I contributed anything scientifically but in the sense that I signed the corporation papers and, and owned founder’s stock.</p>
+  <span class="author">- Arthur Rock</span>
+</div>
+
+<div class="small-quote">
+  <p>To do nothing is to hold yourself still so that you can perceive what is actually there.</p>
+  <span class="author">- Jenny Odell</span>
+</div>
+
+<div class="small-quote"><p>What is it to feel everything that you wish to feel nothing?</p></div>
+
+<div class="small-quote"><p>Life is all shades of grey, but decisions on it are just black or white. And the accumulated aggregate is your shade of grey.</p></div>
+
+<div class="small-quote">
+  <p>Work hard, have purpose.</p>
+  <span class="author">- Jamie Dimon</span>
+</div>
+
+<div class="small-quote">
   <p>The gardener does not make a plant grow. The job of a gardener is to create optimal conditions.</p>
   <span class="author">- Sir Ken Robinson</span>
 </div>
